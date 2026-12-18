@@ -1,0 +1,8 @@
+flooder @ git+https://github.com/plus-rkwitt/flooder.git@7fb013060e2e1c4ee11533d60894e080c7238c4a
+fpsample==1.0.2
+gudhi==3.13.0
+matplotlib==3.11.2
+numpy==2.5.4
+pandas==2.3.3
+scipy==1.18.1
+torch==2.15.0
